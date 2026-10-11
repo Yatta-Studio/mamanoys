@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mama Noy's Kitchen — Laotian-Tex-Mex catering and signature Hot Chili Garlic Oil in Austin, Texas.">
+  <title>Mama Noy's Kitchen — Chili Oil & Catering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,700;9..144,800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --cream:#f7f0df;
+      --paper:#fffaf0;
+      --ink:#201b16;
+      --red:#b52c1f;
+      --orange:#e86c28;
+      --gold:#e6ad3b;
+      --green:#53634b;
+      --line:#d9cdb7;
+      --shadow:0 18px 50px rgba(40,25,12,.12);
+      --radius:24px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;line-height:1.5}
+    a{color:inherit}
+    img{max-width:100%;display:block}
+    .topbar{background:var(--red);color:#fff;padding:9px 20px;text-align:center;font-weight:700;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
+    nav{position:sticky;top:0;z-index:20;background:rgba(247,240,223,.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav-inner{max-width:1180px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .logo{font-family:Fraunces,serif;font-size:1.45rem;font-weight:800;text-decoration:none;line-height:1}
+    .logo span{color:var(--red)}
+    .nav-links{display:flex;gap:22px;align-items:center;font-size:.92rem;font-weight:700}
+    .nav-links a{text-decoration:none}
+    .nav-links a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+    .nav-cta{background:var(--ink);color:#fff!important;padding:11px 16px;border-radius:999px}
+    .hero{max-width:1180px;margin:auto;padding:72px 22px 85px;display:grid;grid-template-columns:1.03fr .97fr;gap:48px;align-items:center}
+    .eyebrow{display:inline-flex;gap:8px;align-items:center;font-size:.78rem;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:var(--red);margin-bottom:18px}
+    .eyebrow:before{content:"✦";color:var(--orange)}
+    h1,h2,h3{font-family:Fraunces,serif;line-height:.98;margin:0 0 18px}
+    h1{font-size:clamp(3.5rem,7vw,6.7rem);letter-spacing:-.055em}
+    h1 em{color:var(--red);font-style:normal}
+    .hero-copy{font-size:1.12rem;max-width:580px;color:#51483d}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 20px;border-radius:999px;text-decoration:none;font-weight:800;border:2px solid var(--ink);transition:.2s transform,.2s background}
+    .btn:hover{transform:translateY(-2px)}
+    .btn.primary{background:var(--red);border-color:var(--red);color:#fff}
+    .btn.secondary{background:transparent}
+    .hero-art{position:relative}
+    .hero-art img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:42% 58% 48% 52% / 48% 45% 55% 52%;box-shadow:var(--shadow)}
+    .stamp{position:absolute;right:-10px;bottom:18px;width:145px;height:145px;border-radius:50%;background:var(--gold);display:grid;place-items:center;text-align:center;font-weight:900;text-transform:uppercase;line-height:1.05;font-size:.78rem;transform:rotate(9deg);border:4px solid var(--ink);box-shadow:7px 8px 0 var(--ink)}
+    .ticker{background:var(--ink);color:#fff;overflow:hidden;border-block:2px solid var(--ink)}
+    .ticker-track{display:flex;width:max-content;gap:42px;padding:14px 0;font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;animation:scroll 24s linear infinite}
+    .ticker-track span:after{content:"✦";margin-left:42px;color:var(--gold)}
+    @keyframes scroll{to{transform:translateX(-50%)}}
+    section{padding:92px 22px}
+    .wrap{max-width:1180px;margin:auto}
+    .section-head{display:flex;justify-content:space-between;gap:28px;align-items:end;margin-bottom:36px}
+    .section-head h2{font-size:clamp(2.5rem,5vw,4.5rem);letter-spacing:-.04em}
+    .section-head p{max-width:430px;color:#5d544a}
+    .product{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
+    .product-photo{background:var(--paper);border:1px solid var(--line);padding:30px;border-radius:var(--radius);box-shadow:var(--shadow)}
+    .product-photo img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:18px}
+    .product-info .kicker{font-weight:800;color:var(--red);text-transform:uppercase;letter-spacing:.1em;font-size:.8rem}
+    .product-info h2{font-size:clamp(2.8rem,5vw,5rem)}
+    .price{font-size:1.7rem;font-weight:900;margin:8px 0 18px}
+    .pill-row{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0}
+    .pill{border:1px solid var(--line);border-radius:999px;padding:8px 12px;font-size:.83rem;font-weight:700;background:rgba(255,255,255,.35)}
+    .callout{margin-top:28px;border-left:5px solid var(--orange);padding:14px 18px;background:#f0e4cc;border-radius:0 14px 14px 0;font-weight:600}
+    .dark{background:var(--ink);color:#fff}
+    .dark .section-head p,.dark .muted{color:#cfc4b6}
+    .packages{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:28px;background:#2a241e;min-height:290px;display:flex;flex-direction:column}
+    .card:nth-child(2){background:var(--red)}
+    .card:nth-child(3){background:#76552b}
+    .card .num{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;opacity:.75}
+    .card h3{font-size:2rem;margin-top:38px}
+    .card p{color:#eee2d4}
+    .menu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0 70px}
+    .menu-item{padding:20px 0;border-bottom:1px dashed #bcae99;display:flex;justify-content:space-between;gap:24px}
+    .menu-item strong{font-family:Fraunces,serif;font-size:1.35rem}
+    .menu-item p{margin:5px 0 0;color:#665c50;font-size:.92rem}
+    .heat{white-space:nowrap;color:var(--red);font-weight:800}
+    .story{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+    .story img{border-radius:28px;aspect-ratio:4/3;object-fit:cover}
+    .story h2{font-size:clamp(2.7rem,5vw,4.7rem)}
+    .quote{font-family:Fraunces,serif;font-size:1.65rem;line-height:1.2;border-top:2px solid var(--ink);padding-top:20px;margin-top:28px}
+    .cta{background:var(--orange);padding:70px 22px}
+    .cta-inner{max-width:900px;margin:auto;text-align:center}
+    .cta h2{font-size:clamp(3rem,6vw,5.8rem)}
+    .cta p{font-size:1.1rem;max-width:650px;margin:0 auto 25px}
+    footer{background:#16120f;color:#ddd;padding:45px 22px}
+    .footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
+    footer a{color:#fff;text-underline-offset:3px}
+    .small{font-size:.84rem;color:#aaa}
+    @media(max-width:850px){
+      .nav-links a:not(.nav-cta){display:none}
+      .hero,.product,.story{grid-template-columns:1fr}
+      .hero{padding-top:55px}
+      .hero-art{max-width:620px;margin:auto}
+      .packages{grid-template-columns:1fr}
+      .menu-grid{grid-template-columns:1fr}
+      .section-head{display:block}
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">Austin, Texas • Laotian-Tex-Mex comfort food • Handmade with love</div>
+
+  <nav>
+    <div class="nav-inner">
+      <a class="logo" href="#">Mama <span>Noy's</span></a>
+      <div class="nav-links">
+        <a href="#chili-oil">Chili Oil</a>
+        <a href="#catering">Catering</a>
+        <a href="#menu">Menu</a>
+        <a href="#story">Our Story</a>
+        <a class="nav-cta" href="#contact">Book Mama Noy's</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">A little bit of Laos. A whole lot of Austin.</div>
+        <h1>Big flavor.<br><em>Real family.</em></h1>
+        <p class="hero-copy">Mama Noy's Kitchen brings home-style Laotian and Tex-Mex flavors to parties, offices, celebrations — and your everyday plate.</p>
+        <div class="actions">
+          <a class="btn primary" href="#chili-oil">Shop Chili Oil →</a>
+          <a class="btn secondary" href="#catering">Plan an Event</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.squarespace-cdn.com/content/v1/6154ec3fe3033d0655a7ec8f/1633236004803-MO1GAGPAP4NTP1X9N38J/Mama%2BNoy%E2%80%99s%2BHot%2BChili%2BGarlic%2BOil%2B%E2%80%93%2BBold%2Band%2BSpicy%2BFlavor" alt="Mama Noy's Hot Chili Garlic Oil">
+        <div class="stamp">Handmade<br>in<br>ATX</div>
+      </div>
+    </section>
+
+    <div class="ticker">
+      <div class="ticker-track">
+        <span>Hot Chili Garlic Oil</span><span>Laotian + Tex-Mex</span><span>Catering</span><span>Family Recipe</span>
+        <span>Hot Chili Garlic Oil</span><span>Laotian + Tex-Mex</span><span>Catering</span><span>Family Recipe</span>
+      </div>
+    </div>
+
+    <section id="chili-oil">
+      <div class="wrap product">
+        <div class="product-photo">
+          <img src="https://images.squarespace-cdn.com/content/v1/6154ec3fe3033d0655a7ec8f/5c6600cf-01c9-4cde-966f-3b48b5a2c544/chilioil8oz.jpeg" alt="Jars of Mama Noy's Hot Chili Garlic Oil">
+        </div>
+        <div class="product-info">
+          <div class="kicker">The bottle that started it all</div>
+          <h2>Hot Chili<br>Garlic Oil</h2>
+          <div class="price">From $8</div>
+          <p>Made from Mama Noy's family recipe, with a bold blend of chili, garlic, shallots and secret family ingredients. Just enough heat to make everything on your plate more interesting.</p>
+          <div class="pill-row">
+            <span class="pill">🌶 Bold heat</span>
+            <span class="pill">🧄 Garlic-forward</span>
+            <span class="pill">🥢 Lao-inspired</span>
+            <span class="pill">❤️ Family recipe</span>
+          </div>
+          <div class="actions">
+            <a class="btn primary" href="https://www.mamanoyskitchen.com/shop">Buy Chili Oil →</a>
+            <a class="btn secondary" href="#recipes">How to use it</a>
+          </div>
+          <div class="callout">Tacos. Noodles. Eggs. Rice. Spring rolls. If it needs a little something, this is the something.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catering" class="dark">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Feed your people</div>
+            <h2>Let's make<br>your event delicious.</h2>
+          </div>
+          <p>Mama Noy's caters parties and private events with flexible menus designed around your guests, dietary needs and the kind of gathering you're planning.</p>
+        </div>
+        <div class="packages">
+          <article class="card">
+            <div class="num">Package 01</div>
+            <h3>Small + Casual</h3>
+            <p>For birthdays, family gatherings, showers and smaller celebrations.</p>
+          </article>
+          <article class="card">
+            <div class="num">Package 02</div>
+            <h3>Office + Mid-Size</h3>
+            <p>A crowd-friendly spread for office parties, team lunches and get-togethers.</p>
+          </article>
+          <article class="card">
+            <div class="num">Package 03</div>
+            <h3>Big Moments</h3>
+            <p>For weddings, anniversaries and the moments that deserve a table full of food.</p>
+          </article>
+        </div>
+        <div class="actions" style="margin-top:28px">
+          <a class="btn primary" href="#contact">Request a Catering Quote →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Catering menu</div>
+            <h2>Favorites<br>with a kick.</h2>
+          </div>
+          <p>These are featured dishes from Mama Noy's current menu and recipe collection. Catering menus can be customized for your event.</p>
+        </div>
+        <div class="menu-grid">
+          <div class="menu-item"><div><strong>Three Amigos</strong><p>Kimchi, Blazin' and Laab tacos with Mama Noy's signature sauce.</p></div><div class="heat">🌶🌶🌶</div></div>
+          <div class="menu-item"><div><strong>Godzilla Rolls</strong><p>Burrito-sized spring rolls packed with fresh vegetables, protein and dipping sauce.</p></div><div class="heat">🌶</div></div>
+          <div class="menu-item"><div><strong>Kick-Butt Fried Rice</strong><p>Flavor-packed fried rice finished with Mama Noy's signature chili oil.</p></div><div class="heat">🌶🌶</div></div>
+          <div class="menu-item"><div><strong>Mama Noy's Lo Mein</strong><p>Classic lo mein with a sweet-savory twist and signature chili oil.</p></div><div class="heat">🌶</div></div>
+          <div class="menu-item"><div><strong>Spring Rolls</strong><p>Fresh, crisp rolls loaded with greens, herbs and your choice of protein.</p></div><div class="heat">🌶</div></div>
+          <div class="menu-item"><div><strong>BBQ Chicken Sliders</strong><p>Texas-style BBQ chicken with a Laotian-inspired twist and colorful slaw.</p></div><div class="heat">🌶🌶</div></div>
+          <div class="menu-item"><div><strong>Coconut Shrimp</strong><p>Crispy shrimp with tropical flavor — built for a party table.</p></div><div class="heat">🌶</div></div>
+          <div class="menu-item"><div><strong>Custom Menu</strong><p>Have dietary restrictions or a unique idea? Mama Noy can build around your event.</p></div><div class="heat">♥</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="story">
+      <div class="wrap story">
+        <img src="https://images.squarespace-cdn.com/content/v1/6154ec3fe3033d0655a7ec8f/1633236004803-MO1GAGPAP4NTP1X9N38J/Mama%2BNoy%E2%80%99s%2BHot%2BChili%2BGarlic%2BOil%2B%E2%80%93%2BBold%2Band%2BSpicy%2BFlavor" alt="Mama Noy's chili oil">
+        <div>
+          <div class="eyebrow">It’s a family affair</div>
+          <h2>Recipes passed down. Flavor turned up.</h2>
+          <p>Mama Noy learned the art of Laotian cooking alongside her mother after her family immigrated from Pakse, Laos. Today, those memories show up in a menu that blends Laotian traditions with the comfort and energy of Texas.</p>
+          <p class="quote">“A little bit of Texas, a little bit of Laotian, a whole lot of flavor.”</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="recipes" style="padding-top:20px">
+      <div class="wrap" style="text-align:center">
+        <div class="eyebrow">Put it on everything</div>
+        <h2 style="font-size:clamp(2.7rem,5vw,4.8rem)">Tacos → noodles → eggs → repeat.</h2>
+        <p style="max-width:650px;margin:0 auto;color:#5d544a">Use Mama Noy's chili oil as a finishing sauce, dipping sauce or recipe ingredient. Explore the recipe collection for spring rolls, Three Amigos, lo mein and Kick-Butt Fried Rice.</p>
+        <div class="actions" style="justify-content:center">
+          <a class="btn secondary" href="https://www.mamanoyskitchen.com/recipes">Explore Recipes →</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="cta">
+      <div class="cta-inner">
+        <div class="eyebrow" style="color:var(--ink)">Ready to feed your people?</div>
+        <h2>Bring Mama Noy's to the party.</h2>
+        <p>Tell us about your event, guest count and what you're craving. We'll work with you on a menu that fits.</p>
+        <div class="actions" style="justify-content:center">
+          <a class="btn" href="mailto:noy@mamanoyskitchen.com?subject=Catering%20Inquiry">Email Mama Noy →</a>
+          <a class="btn secondary" href="https://www.instagram.com/mamanoys">Instagram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <div class="logo">Mama <span>Noy's</span></div>
+        <div class="small" style="margin-top:10px">Laotian-Tex-Mex catering + signature chili oil<br>Austin, Texas</div>
+      </div>
+      <div class="small">
+        Prep-ATX • 1300 E. Anderson Lane #1203, Austin, TX 78752<br>
+        Monday–Friday, 8 AM–3 PM CT • By appointment
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
